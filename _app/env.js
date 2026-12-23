@@ -1,0 +1,1 @@
+export const env={"PUBLIC_SITE_URL":"https://zeddrix.com","PUBLIC_GA4_ID":"G-9WLT39ZCE8"}
